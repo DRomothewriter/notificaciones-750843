@@ -1,0 +1,28 @@
+{
+  "name": "notificaciones-750843",
+  "version": "1.0.0",
+  "description": "Módulo de notificaciones (envío de correos vía SNS) - Examen 2",
+  "license": "ISC",
+  "author": "Diego Romo Mendoza",
+  "type": "commonjs",
+  "main": "dist/server.js",
+  "scripts": {
+    "start": "node dist/server.js",
+    "build": "tsc",
+    "dev": "nodemon src/server.ts"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.0.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@aws-sdk/client-sns": "^3.1005.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
